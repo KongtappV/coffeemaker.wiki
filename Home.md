@@ -1,7 +1,7 @@
 CoffeeMaker JUnit - Requirements Traceability Matrix
 =================================
-Usecase
+[Usecase Wiki Page](https://github.com/KongtappV/coffeemaker/wiki/Usecase)
 
-Testcase
+[Testcase Wiki Page](https://github.com/KongtappV/coffeemaker/wiki/Testcase)
 
-Requirements Traceability Matrix
+[Requirements Traceability Matrix - Wiki Page](https://github.com/KongtappV/coffeemaker/wiki/Requirements-Traceability-Matrix)
