@@ -3,7 +3,7 @@
 |U2| Add a Recipe |TC01, TC02, TC03, TC04|TC01 - Pass|
 |  |              |                      |TC02 - Pass|
 |  |              |                      |TC03 - Pass|
-|  |              |                      |TC04 - Fail|
+|  |              |                      |TC04 - Fail!|
 |U3| Delete a Recipe |TC05, TC06, TC07   |TC05 - Pass|
 |  |              |                      |TC06 - Pass|
 |  |              |                      |TC07 - Pass|
@@ -15,8 +15,8 @@
 |  |              |TC19, TC20            |TC13 - Pass|
 |  |              |                      |TC14 - Pass|
 |  |              |                      |TC15 - Pass|
-|  |              |                      |TC16 - Fail|
-|  |              |                      |TC17 - Fail|
+|  |              |                      |TC16 - Fail!|
+|  |              |                      |TC17 - Fail!|
 |  |              |                      |TC18 - Pass|
 |  |              |                      |TC19 - Pass|
 |  |              |                      |TC20 - Pass|
