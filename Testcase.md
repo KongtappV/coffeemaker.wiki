@@ -26,3 +26,4 @@
 |TC24| testMakeCoffeeNotEnoughMoney |check if the change after the payment is calculated correctly. pay less than cost|
 |TC25| testMakeCoffeeNegativeMoney |Amount of money pay in makeCoffee() as negative integer.|
 |TC26| testMakeCoffeeOutOfBound |try to order beverage out of bound (100th Position).|
+|TC27| testAddInventory |Add coffee, milk, sugar and chocolate and checkInventory() to see if the result is correct.|
