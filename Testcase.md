@@ -10,7 +10,7 @@
 |TC08| testEditRecipe |add a recipe then edit it, check if that book is edited or not.|
 |TC09| testEditRecipeOutOfBound |add a recipe then try to edit 5th recipe.|
 |TC10| testEditRecipeName |add a recipe then edit it and check if the name is change correctly.|
-|TC11| testAddInventoryString |try to add item to inventory with quantity as string.|
+|TC11| testAddInventory |Add coffee, milk, sugar and chocolate and checkInventory() to see if the result is correct.|
 |TC12| testAddInventoryCoffeePositive |add inventory, set parameter of coffee as positive integer.|
 |TC13| testAddInventoryCoffeeNegative |add inventory, set parameter of coffee as negative integer.|
 |TC14| testAddInventoryMilkPositive |add inventory, set parameter of milk as positive integer.|
@@ -26,4 +26,10 @@
 |TC24| testMakeCoffeeNotEnoughMoney |check if the change after the payment is calculated correctly. pay less than cost|
 |TC25| testMakeCoffeeNegativeMoney |Amount of money pay in makeCoffee() as negative integer.|
 |TC26| testMakeCoffeeOutOfBound |try to order beverage out of bound (100th Position).|
-|TC27| testAddInventory |Add coffee, milk, sugar and chocolate and checkInventory() to see if the result is correct.|
+|TC27| testMakeCoffeeNoIngredient | try to make coffee that uses ingredient exceed the amount in inventory.|
+|TC28| testMakeCoffeeNullRecipe | try to make coffee when you didn't add any recipe.|
+|TC29| testAddCoffeeString | add inventory, set parameter of coffee as string |
+|TC30| testAddMilkString |add inventory, set parameter of milk as string.|
+|TC31| testAddSugarString |add inventory, set parameter of sugar as string.|
+|TC32| testAddChocolateString |add inventory, set parameter of chocolate as string.|
+|TC33| testEditNullRecipe | try to edit recipe when you didn't add any recipe. |
